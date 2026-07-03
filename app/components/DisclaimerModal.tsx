@@ -14,7 +14,7 @@ export default function DisclaimerModal({ onAccept }: DisclaimerModalProps) {
   useEffect(() => {
     setIsMounted(true);
     if (typeof window !== 'undefined') {
-      const accepted = localStorage.getItem('arventis_disclaimer_accepted');
+      const accepted = localStorage.getItem('Accleon_disclaimer_accepted');
       if (accepted !== 'true') {
         setIsOpen(true);
       }
@@ -23,7 +23,7 @@ export default function DisclaimerModal({ onAccept }: DisclaimerModalProps) {
 
   const handleProceed = () => {
     if (typeof window !== 'undefined') {
-      localStorage.setItem('arventis_disclaimer_accepted', 'true');
+      localStorage.setItem('Accleon_disclaimer_accepted', 'true');
     }
     setIsOpen(false);
     if (onAccept) {
@@ -53,13 +53,13 @@ export default function DisclaimerModal({ onAccept }: DisclaimerModalProps) {
         {/* Disclaimer Body Text */}
         <div className="space-y-4 font-sans text-xs sm:text-sm text-black/75 font-light leading-relaxed max-h-[45vh] overflow-y-auto pr-2 custom-scrollbar">
           <p>
-            The Bar Council of India does not permit advertisement or solicitation by advocates in any form or manner. By accessing this website, <strong className="text-black font-semibold">www.arventispartners.com</strong>, you acknowledge and confirm that you are seeking information relating to <strong className="text-black font-semibold">Arventis Partners</strong> of your own accord and that there has been no form of solicitation, advertisement or inducement by Arventis Partners or its members.
+            The Bar Council of India does not permit advertisement or solicitation by advocates in any form or manner. By accessing this website, <strong className="text-black font-semibold">www.accleonpartners.com</strong>, you acknowledge and confirm that you are seeking information relating to <strong className="text-black font-semibold">Accleon Partners</strong> of your own accord and that there has been no form of solicitation, advertisement or inducement by Accleon Partners or its members.
           </p>
           <p>
             The content of this website is for informational purposes only and should not be interpreted as soliciting or advertisement. No material/information provided on this website should be construed as legal advice.
           </p>
           <p>
-            Arventis Partners shall not be liable for consequences of any action taken by relying on the material/information provided on this website. The contents of this website are the intellectual property of Arventis Partners.
+            Accleon Partners shall not be liable for consequences of any action taken by relying on the material/information provided on this website. The contents of this website are the intellectual property of Accleon Partners.
           </p>
         </div>
 
@@ -89,3 +89,4 @@ export default function DisclaimerModal({ onAccept }: DisclaimerModalProps) {
     </div>
   );
 }
+

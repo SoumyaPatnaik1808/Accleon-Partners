@@ -21,7 +21,7 @@ export default function TermsOfUsePage() {
               Terms of Use
             </h1>
             <p className="font-sans text-lg md:text-xl font-medium text-black/60 uppercase tracking-widest">
-              Arventis Partners
+              Accleon Partners
             </p>
           </div>
 
@@ -37,7 +37,7 @@ export default function TermsOfUsePage() {
             <section>
               <h2 className="font-serif text-2xl font-bold mb-4">1. Disclaimer Under the Bar Council of India Rules</h2>
               <p className="font-sans text-base md:text-lg leading-[1.8]">
-                This website is intended solely to provide general information about Arventis Partners, its people, and the nature of its strategy consulting and legal advisory practice. It is not intended, and should not be construed, as advertising, solicitation, or an invitation to engage the Firm for any matter. The Bar Council of India does not permit advocates to solicit work or advertise. By accessing this website, you confirm that you are seeking information of your own accord, that there has been no solicitation or inducement of any sort from the Firm, and that no advocate-client or advisory relationship is created through mere access to, or use of, this website.
+                This website is intended solely to provide general information about Accleon Partners, its people, and the nature of its strategy consulting and legal advisory practice. It is not intended, and should not be construed, as advertising, solicitation, or an invitation to engage the Firm for any matter. The Bar Council of India does not permit advocates to solicit work or advertise. By accessing this website, you confirm that you are seeking information of your own accord, that there has been no solicitation or inducement of any sort from the Firm, and that no advocate-client or advisory relationship is created through mere access to, or use of, this website.
               </p>
             </section>
 
@@ -51,7 +51,7 @@ export default function TermsOfUsePage() {
             <section>
               <h2 className="font-serif text-2xl font-bold mb-4">3. Intellectual Property</h2>
               <p className="font-sans text-base md:text-lg leading-[1.8]">
-                All content on this website, including text, graphics, logos, and design, is the property of Arventis Partners or its licensors. No content may be reproduced, distributed, or used for commercial purposes without prior written consent.
+                All content on this website, including text, graphics, logos, and design, is the property of Accleon Partners or its licensors. No content may be reproduced, distributed, or used for commercial purposes without prior written consent.
               </p>
             </section>
 
@@ -72,14 +72,14 @@ export default function TermsOfUsePage() {
             <section>
               <h2 className="font-serif text-2xl font-bold mb-4">6. Limitation of Liability</h2>
               <p className="font-sans text-base md:text-lg leading-[1.8]">
-                To the fullest extent permitted by law, Arventis Partners, its partners, and employees shall not be liable for any damages arising out of, or in connection with, access to or use of this website, including reliance on any content contained herein.
+                To the fullest extent permitted by law, Accleon Partners, its partners, and employees shall not be liable for any damages arising out of, or in connection with, access to or use of this website, including reliance on any content contained herein.
               </p>
             </section>
 
             <section>
               <h2 className="font-serif text-2xl font-bold mb-4">7. Indemnification</h2>
               <p className="font-sans text-base md:text-lg leading-[1.8]">
-                You agree to indemnify and hold harmless Arventis Partners, its partners, and employees from any claims or liabilities arising out of your misuse of this website or violation of these Terms.
+                You agree to indemnify and hold harmless Accleon Partners, its partners, and employees from any claims or liabilities arising out of your misuse of this website or violation of these Terms.
               </p>
             </section>
 
@@ -104,3 +104,4 @@ export default function TermsOfUsePage() {
     </main>
   );
 }
+

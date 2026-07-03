@@ -46,7 +46,6 @@ export default function Navbar() {
   const navItems = [
     { label: 'about', href: '/about' },
     { label: 'services', href: '/services' },
-    { label: 'our people', href: '/our-people' },
     { label: 'contact us', href: '/contact-us' },
   ];
 
@@ -75,8 +74,8 @@ export default function Navbar() {
             className="hover-target inline-flex items-center h-full relative transition-transform duration-300 hover:scale-[1.02]"
           >
             <Image
-              src={isHeaderWhite ? "/logo.png" : "/logo-final.png"}
-              alt="Arventis Partners Logo"
+              src={isHeaderWhite ? "/logo-whitebg.png" : "/logo-blackbg.png"}
+              alt="Accleon Partners Logo"
               width={450}
               height={120}
               priority

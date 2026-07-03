@@ -21,14 +21,14 @@ export default function PrivacyPolicyPage() {
               Privacy Policy
             </h1>
             <p className="font-sans text-lg md:text-xl font-medium text-black/60 uppercase tracking-widest">
-              Arventis Partners
+              Accleon Partners
             </p>
           </div>
 
           {/* Intro Paragraph */}
           <div className="font-sans text-base md:text-lg leading-[1.8] mb-12">
             <p>
-              Arventis Partners (“Arventis,” “the Firm,” “we,” “us,” or “our”) respects the privacy of every individual and organization that visits our website or engages with our strategy consulting and legal advisory services. This Privacy Policy explains what information we collect, how we use it, and the choices available to you. By accessing our website or engaging our services, you agree to the terms of this Privacy Policy.
+              Accleon Partners (“Accleon,” “the Firm,” “we,” “us,” or “our”) respects the privacy of every individual and organization that visits our website or engages with our strategy consulting and legal advisory services. This Privacy Policy explains what information we collect, how we use it, and the choices available to you. By accessing our website or engaging our services, you agree to the terms of this Privacy Policy.
             </p>
           </div>
 
@@ -115,3 +115,4 @@ export default function PrivacyPolicyPage() {
     </main>
   );
 }
+

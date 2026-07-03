@@ -158,7 +158,7 @@ export default function AboutPage() {
                     Most businesses run two advisors: one for strategy, one for law. Then spend weeks reconciling what the two don't agree on.
                   </p>
                   <p>
-                    We built Arventis to skip that step. One team carries the idea from first strategy call to final legal execution. Nothing gets lost in the handoff, because there is no handoff.
+                    We built Accleon to skip that step. One team carries the idea from first strategy call to final legal execution. Nothing gets lost in the handoff, because there is no handoff.
                   </p>
                   <p>
                     One point of accountability. One standard, applied every time.
@@ -305,3 +305,4 @@ export default function AboutPage() {
     </div>
   );
 }
+

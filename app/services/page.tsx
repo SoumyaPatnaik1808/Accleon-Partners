@@ -112,12 +112,12 @@ export default function ServicesPage() {
       <section className="relative w-full py-10 md:py-14 px-6 md:px-16 bg-white">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
           
-          {/* Card 1: Arventis Consulting */}
+          {/* Card 1: Accleon Consulting */}
           <div className="scroll-fade-up group bg-white border border-black/10 rounded-[2px] overflow-hidden shadow-2xl transition-all duration-500 flex flex-col min-h-[480px]">
             <div className="relative h-[240px] w-full overflow-hidden">
               <Image
                 src="/arvBuisness-bg.jpg"
-                alt="Arventis Consulting"
+                alt="Accleon Consulting"
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
               />
@@ -125,7 +125,7 @@ export default function ServicesPage() {
             <div className="p-8 sm:p-10 flex flex-col justify-between flex-1 bg-white">
               <div className="space-y-4">
                 <h2 className="font-serif text-2xl sm:text-3xl font-light tracking-wider leading-tight text-black text-center">
-                  ARVENTIS CONSULTING
+                  Accleon Consulting
                 </h2>
                 <p className="font-sans text-sm text-black/70 font-light leading-relaxed text-center">
                   Senior strategy advisory engineered for execution.<br />
@@ -144,12 +144,12 @@ export default function ServicesPage() {
             </div>
           </div>
 
-          {/* Card 2: Arventis Legal */}
+          {/* Card 2: Accleon Legal */}
           <div className="scroll-fade-up transition-delay-100 group bg-white border border-black/10 rounded-[2px] overflow-hidden shadow-2xl transition-all duration-500 flex flex-col min-h-[480px]">
             <div className="relative h-[240px] w-full overflow-hidden">
               <Image
                 src = "/arvlegal-bg.jpg"
-                alt="Arventis Legal"
+                alt="Accleon Legal"
                 fill
                 className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
               />
@@ -157,7 +157,7 @@ export default function ServicesPage() {
             <div className="p-8 sm:p-10 flex flex-col justify-between flex-1 bg-white">
               <div className="space-y-4">
                 <h2 className="font-serif text-2xl sm:text-3xl font-light tracking-wider leading-tight text-black text-center">
-                  ARVENTIS LEGAL
+                  Accleon Legal
                 </h2>
                 <p className="font-sans text-sm text-black/75 font-light leading-relaxed text-center">
                   Courtroom credibility and senior advocacy across trial courts, high courts, arbitral tribunals, and the Supreme Court of India.<br />
@@ -227,3 +227,4 @@ export default function ServicesPage() {
     </div>
   );
 }
+

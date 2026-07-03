@@ -65,18 +65,18 @@ export default function FAQPage() {
   const faqs: FAQItem[] = [
     {
       category: 'PRACTICE ARCHITECTURE',
-      question: 'How does Arventis Partners combine legal counsel and strategy consulting?',
-      answer: 'Arventis Partners operates as a unified dual-discipline firm. High\u2011stakes commercial decisions — whether cross-border market entry, corporate restructuring, or M&A — carry both commercial growth and legal regulatory implications. Our senior partners stay in the room from strategic design to courtroom advocacy, ensuring seamless alignment without institutional hand-offs.'
+      question: 'How does Accleon Partners combine legal counsel and strategy consulting?',
+      answer: 'Accleon Partners operates as a unified dual-discipline firm. High\u2011stakes commercial decisions — whether cross-border market entry, corporate restructuring, or M&A — carry both commercial growth and legal regulatory implications. Our senior partners stay in the room from strategic design to courtroom advocacy, ensuring seamless alignment without institutional hand-offs.'
     },
     {
       category: 'OFFICES & FOOTPRINT',
-      question: 'Where are Arventis Partners offices and practice footprints located?',
+      question: 'Where are Accleon Partners offices and practice footprints located?',
       answer: 'We maintain physical offices in Hyderabad (Yusufguda), Lucknow (Lalbagh), Cuttack (CDA Sector 8), and Shimla (CPRI). Additionally, our team regularly appears before High Courts, arbitral tribunals, and regulatory bodies across Delhi, Mumbai, Pune, Chandigarh, and Kolkata, as well as managing international consulting mandates across the GCC, UK, US, and South Korea.'
     },
     {
       category: 'CONFIDENTIALITY & NDAs',
       question: 'What confidentiality standards govern mandate enquiries?',
-      answer: 'All communications, preliminary documentation, and mandate enquiries submitted to Arventis Partners are protected under strict attorney-client privilege protocols and institutional non-disclosure agreements (NDAs). Data is handled through encrypted channels.'
+      answer: 'All communications, preliminary documentation, and mandate enquiries submitted to Accleon Partners are protected under strict attorney-client privilege protocols and institutional non-disclosure agreements (NDAs). Data is handled through encrypted channels.'
     },
     {
       category: 'MANDATE INITIATION',
@@ -191,3 +191,4 @@ export default function FAQPage() {
     </div>
   );
 }
+

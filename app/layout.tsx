@@ -12,15 +12,15 @@ const graphik = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://arventispartners.com"),
+  metadataBase: new URL("https://accleonpartners.com"),
   title: {
-    default: "Arventis Partners | Strategy & Legal Advisory",
-    template: "%s | Arventis Partners",
+    default: "Accleon Partners | Strategy & Legal Advisory",
+    template: "%s | Accleon Partners",
   },
   description:
-    "Arventis Partners is an elite dual-discipline firm combining strategy consulting and legal advocacy across corporate litigation, arbitration, regulatory compliance, and GTM expansion.",
+    "Accleon Partners is an elite dual-discipline firm combining strategy consulting and legal advocacy across corporate litigation, arbitration, regulatory compliance, and GTM expansion.",
   keywords: [
-    "Arventis Partners",
+    "Accleon Partners",
     "Strategy Consulting",
     "Legal Advisory",
     "Corporate Advocacy",
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
     "Shimla Law Firm",
     "Commercial Dispute Resolution",
   ],
-  authors: [{ name: "Arventis Partners", url: "https://arventispartners.com" }],
-  creator: "Arventis Partners",
-  publisher: "Arventis Partners",
+  authors: [{ name: "Accleon Partners", url: "https://accleonpartners.com" }],
+  creator: "Accleon Partners",
+  publisher: "Accleon Partners",
   formatDetection: {
     email: false,
     address: false,
@@ -48,16 +48,16 @@ export const metadata: Metadata = {
     apple: "/favicon-final.png?v=5",
   },
   openGraph: {
-    title: "Arventis Partners | Strategy & Legal Advisory",
+    title: "Accleon Partners | Strategy & Legal Advisory",
     description: "Elite advisory for the architecture of international commerce and the preservation of legal integrity.",
-    url: "https://arventispartners.com",
-    siteName: "Arventis Partners",
+    url: "https://accleonpartners.com",
+    siteName: "Accleon Partners",
     images: [
       {
         url: "/logo-extended.png",
         width: 1200,
         height: 630,
-        alt: "Arventis Partners Logo",
+        alt: "Accleon Partners Logo",
       },
     ],
     locale: "en_US",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Arventis Partners | Strategy & Legal Advisory",
+    title: "Accleon Partners | Strategy & Legal Advisory",
     description: "Elite advisory for international commerce and legal advocacy.",
     images: ["/logo-extended.png"],
   },
@@ -92,10 +92,10 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "LegalService",
-        "@id": "https://arventispartners.com/#organization",
-        "name": "Arventis Partners",
-        "url": "https://arventispartners.com",
-        "logo": "https://arventispartners.com/logo-extended.png",
+        "@id": "https://accleonpartners.com/#organization",
+        "name": "Accleon Partners",
+        "url": "https://accleonpartners.com",
+        "logo": "https://accleonpartners.com/logo-extended.png",
         "description": "Elite dual-discipline firm combining strategy consulting and legal advocacy.",
         "slogan": "Where Strategy meets standing",
         "address": [
@@ -170,3 +170,4 @@ export default function RootLayout({
     </html>
   );
 }
+

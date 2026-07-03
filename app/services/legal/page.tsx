@@ -34,7 +34,7 @@ const legalPractices = [
     title: 'Civil & Commercial Litigation',
     description: [
       "Commercial disputes require more than technical legal knowledge. They require a thorough understanding of the commercial context in which the dispute arose, a candid assessment of litigation risk on both sides, and the quality of advocacy before trial courts, High Courts, and the Supreme Court to protect or advance the client's position as proceedings develop.",
-      "Arventis Legal represents businesses and individuals in contract disputes, recovery proceedings, and multi-party commercial litigation. Our bench's standing before the Supreme Court of India means that complex, high-value matters do not require a change of counsel as they escalate through the judicial hierarchy. Clients benefit from continuity: the same team that understands the matter at inception argues it at the apex court."
+      "Accleon Legal represents businesses and individuals in contract disputes, recovery proceedings, and multi-party commercial litigation. Our bench's standing before the Supreme Court of India means that complex, high-value matters do not require a change of counsel as they escalate through the judicial hierarchy. Clients benefit from continuity: the same team that understands the matter at inception argues it at the apex court."
     ],
     bullets: [
       'Contract disputes, breach of agreement claims, and enforcement actions',
@@ -49,7 +49,7 @@ const legalPractices = [
     title: 'Business & Corporate Law',
     description: [
       "The legal infrastructure of a business determines its resilience when conditions are favourable and its exposure when they are not. Businesses that treat corporate law as a compliance exercise rather than a strategic input tend to encounter avoidable problems at the points of highest consequence: a fundraise, an acquisition, a regulatory investigation, or a leadership transition.",
-      "Arventis Legal advises businesses at every stage of their lifecycle on entity formation, governance frameworks, commercial contracts, and the legal dimensions of growth decisions. Our counsel is delivered with an awareness of what the legal position means for the client's broader commercial strategy, informed directly by the consulting practice that operates alongside this bench."
+      "Accleon Legal advises businesses at every stage of their lifecycle on entity formation, governance frameworks, commercial contracts, and the legal dimensions of growth decisions. Our counsel is delivered with an awareness of what the legal position means for the client's broader commercial strategy, informed directly by the consulting practice that operates alongside this bench."
     ],
     bullets: [
       'Company formation, structuring, and governance frameworks',
@@ -64,7 +64,7 @@ const legalPractices = [
     num: '03',
     title: 'Estate Planning & Succession',
     description: [
-      "Matters involving family estates, succession, and inheritance carry consequences that extend far beyond the legal outcome. They affect relationships built across generations, the transfer of wealth that has taken decades to accumulate, and the continuity of businesses families intend to preserve. Clients who bring these matters to Arventis Legal receive the same quality of preparation and seniority of counsel as our institutional clients, because the stakes are equally significant.",
+      "Matters involving family estates, succession, and inheritance carry consequences that extend far beyond the legal outcome. They affect relationships built across generations, the transfer of wealth that has taken decades to accumulate, and the continuity of businesses families intend to preserve. Clients who bring these matters to Accleon Legal receive the same quality of preparation and seniority of counsel as our institutional clients, because the stakes are equally significant.",
       "We advise high-net-worth individuals, business families, and NRI clients on testamentary instruments, trust structures, and succession frameworks designed to withstand legal challenge and faithfully reflect the intentions of the person giving the instructions."
     ],
     bullets: [
@@ -81,7 +81,7 @@ const legalPractices = [
     title: 'Real Estate & Property Law',
     description: [
       "Real estate transactions carry significant financial exposure at every stage. The quality of legal preparation at the outset, from title verification through to the structure of transaction documents, determines the client's exposure to dispute, delay, and financial loss at every stage that follows. A transaction structured correctly at the beginning rarely requires the litigation that a poorly documented one almost inevitably does.",
-      "Arventis Legal advises individual homeowners, commercial occupiers, developers, and institutional investors across the full real estate lifecycle: transactional advisory, RERA compliance, property disputes, and real estate litigation. Where a matter proceeds to contested proceedings, clients have continuity of counsel from advisory through to courtroom representation."
+      "Accleon Legal advises individual homeowners, commercial occupiers, developers, and institutional investors across the full real estate lifecycle: transactional advisory, RERA compliance, property disputes, and real estate litigation. Where a matter proceeds to contested proceedings, clients have continuity of counsel from advisory through to courtroom representation."
     ],
     bullets: [
       'Title due diligence, property verification, and encumbrance searches',
@@ -97,7 +97,7 @@ const legalPractices = [
     title: 'Employment Law',
     description: [
       "The legal relationship between an employer and its workforce has grown materially more complex. Statutory obligations governing wages, benefits, workplace safety, anti-discrimination, and termination create a compliance environment that businesses, domestic and international, must navigate carefully. The cost of getting this wrong is not merely regulatory; it is reputational, and increasingly, it is litigated.",
-      "Arventis Legal advises businesses on employment policy frameworks, executive contracts, and the legal dimensions of workforce management. Our counsel is proactive: the employment policies and contracts we design are intended to resolve disputes before they surface, not merely respond to them after."
+      "Accleon Legal advises businesses on employment policy frameworks, executive contracts, and the legal dimensions of workforce management. Our counsel is proactive: the employment policies and contracts we design are intended to resolve disputes before they surface, not merely respond to them after."
     ],
     bullets: [
       'Employment contract drafting and review: executive, senior management, and standard workforce',
@@ -113,7 +113,7 @@ const legalPractices = [
     title: 'Intellectual Property & Technology',
     description: [
       "For businesses competing on the basis of proprietary processes, brand equity, creative output, or technology platforms, intellectual property protection is a core asset management question. IP that is inadequately protected, improperly licensed, or carelessly assigned represents a material vulnerability that often only becomes visible when a dispute makes it so.",
-      "Arventis Legal advises businesses on the full spectrum of intellectual property: trademarks, copyrights, patents, and trade secrets, from registration and licensing through to enforcement. We also counsel clients on technology agreements, software licensing, digital commerce, and data protection obligations under India's evolving regulatory framework."
+      "Accleon Legal advises businesses on the full spectrum of intellectual property: trademarks, copyrights, patents, and trade secrets, from registration and licensing through to enforcement. We also counsel clients on technology agreements, software licensing, digital commerce, and data protection obligations under India's evolving regulatory framework."
     ],
     bullets: [
       'Trademark clearance, prosecution, registration, and protection: India and international',
@@ -130,7 +130,7 @@ const legalPractices = [
     title: 'Construction Law',
     description: [
       "Construction projects generate a volume and variety of legal disputes that few other industries match. Contract interpretation disputes, subcontractor defaults, delay claims, and payment enforcement actions arise in virtually every significant construction engagement. Legal exposure is heightened in cross-border projects where governing law, jurisdiction, and the enforceability of contract terms are themselves contested.",
-      "Arventis Legal advises developers, contractors, subcontractors, and project owners on construction contracts, regulatory compliance, and dispute resolution. We approach construction matters with an understanding of both the legal and commercial dynamics of a project, including the practical realities that determine whether litigation or negotiated resolution better serves the client's interests."
+      "Accleon Legal advises developers, contractors, subcontractors, and project owners on construction contracts, regulatory compliance, and dispute resolution. We approach construction matters with an understanding of both the legal and commercial dynamics of a project, including the practical realities that determine whether litigation or negotiated resolution better serves the client's interests."
     ],
     bullets: [
       'Construction contract drafting, review, and negotiation: EPC, FIDIC, and bespoke forms',
@@ -146,7 +146,7 @@ const legalPractices = [
     title: 'Dispute Resolution & Arbitration',
     description: [
       "As commercial relationships span more jurisdictions, arbitration has become the preferred mechanism for resolving disputes in cross-border and high-value commercial contexts. It offers confidentiality, party autonomy in the choice of governing law and procedure, and, where institutional rules are properly incorporated into the underlying contract, a degree of procedural predictability that litigation rarely matches.",
-      "Arventis Legal represents parties in domestic and international arbitration proceedings, including institutional arbitrations under recognised arbitral rules. We advise on the drafting of arbitration clauses at the contract stage, where a well-structured clause materially reduces the cost and complexity of any dispute that arises, and represent clients through proceedings and the enforcement of awards."
+      "Accleon Legal represents parties in domestic and international arbitration proceedings, including institutional arbitrations under recognised arbitral rules. We advise on the drafting of arbitration clauses at the contract stage, where a well-structured clause materially reduces the cost and complexity of any dispute that arises, and represent clients through proceedings and the enforcement of awards."
     ],
     bullets: [
       'Domestic arbitration: institutional and ad hoc proceedings',
@@ -162,7 +162,7 @@ const legalPractices = [
     title: 'Constitutional & Writ Matters',
     description: [
       "Writ jurisdiction before the High Courts and the Supreme Court of India represents the most demanding arena of legal practice. The quality of preparation required, the depth of constitutional analysis, the precision of the pleadings, and the standard of oral advocacy, is categorically different from what most matters demand. Access to this level of representation at the right moment can determine outcomes that no other legal mechanism could produce.",
-      "Arventis Legal's practice in constitutional and writ matters reflects the bench's direct standing before the Supreme Court of India. We represent individuals, institutions, and businesses whose rights or legitimate interests require intervention at the constitutional level."
+      "Accleon Legal's practice in constitutional and writ matters reflects the bench's direct standing before the Supreme Court of India. We represent individuals, institutions, and businesses whose rights or legitimate interests require intervention at the constitutional level."
     ],
     bullets: [
       'Writ petitions before High Courts and the Supreme Court of India',
@@ -240,7 +240,7 @@ export default function LegalPage() {
 
         <div className="max-w-7xl mx-auto w-full relative z-20 mt-auto pt-16">
           <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light tracking-tight leading-tight text-white mb-6 max-w-4xl drop-shadow-lg">
-            <RevealHeading>ARVENTIS LEGAL</RevealHeading>
+            <RevealHeading>Accleon Legal</RevealHeading>
           </h1>
           <p className="scroll-fade-up font-sans text-sm sm:text-base md:text-lg text-white/90 font-light leading-relaxed max-w-3xl transition-delay-300 drop-shadow-md">
             Elite advocacy and legal counsel delivered by Supreme Court practitioners. <br className="hidden sm:block" />
@@ -282,3 +282,4 @@ export default function LegalPage() {
     </div>
   );
 }
+

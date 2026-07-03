@@ -32,7 +32,7 @@ export async function POST(request: Request) {
     const internalHtmlContent = `
       <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #e0e0e0; border-radius: 4px; background-color: #ffffff;">
         <div style="background-color: #000000; color: #ffffff; padding: 20px; text-align: center; border-radius: 4px 4px 0 0;">
-          <h1 style="margin: 0; font-size: 20px; letter-spacing: 2px;">ARVENTIS PARTNERS</h1>
+          <h1 style="margin: 0; font-size: 20px; letter-spacing: 2px;">Accleon Partners</h1>
           <p style="margin: 5px 0 0 0; font-style: italic; font-size: 12px; color: #fa0249;">New Client Mandate Enquiry</p>
         </div>
         <div style="padding: 20px; color: #000000; line-height: 1.6;">
@@ -60,15 +60,15 @@ export async function POST(request: Request) {
           </div>
         </div>
         <div style="padding: 15px; text-align: center; font-size: 11px; color: #888888; border-top: 1px solid #eeeeee; margin-top: 20px;">
-          Processed under strict NDA protocols. © 2026 Arventis Partners.
+          Processed under strict NDA protocols. © 2026 Accleon Partners.
         </div>
       </div>
     `;
 
     // Fire email
     const internalRes = await resend.emails.send({
-      from: 'contact@arventispartners.com',
-      to: 'arventis-partners@googlegroups.com',
+      from: 'contact@accleonpartners.com',
+      to: 'accleon-partners@googlegroups.com',
       subject: `[New Mandate Enquiry] ${name}`,
       html: internalHtmlContent,
     });
@@ -86,3 +86,4 @@ export async function POST(request: Request) {
     );
   }
 }
+

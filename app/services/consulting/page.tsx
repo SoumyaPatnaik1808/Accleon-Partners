@@ -129,7 +129,7 @@ const consultingServices = [
       'Brand strategy, narrative architecture, and market positioning',
       'Content development and editorial direction aligned to GTM objectives',
       'Performance marketing strategy and campaign execution',
-      'Delivered through a curated specialist partner network, quality-controlled by Arventis'
+      'Delivered through a curated specialist partner network, quality-controlled by Accleon'
     ]
   }
 ];
@@ -200,7 +200,7 @@ export default function ConsultingPage() {
 
         <div className="max-w-7xl mx-auto w-full relative z-20 mt-auto pt-16">
           <h1 className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-light tracking-tight leading-tight text-white mb-6 max-w-4xl drop-shadow-lg">
-            <RevealHeading>ARVENTIS CONSULTING</RevealHeading>
+            <RevealHeading>Accleon Consulting</RevealHeading>
           </h1>
           <p className="scroll-fade-up font-sans text-sm sm:text-base md:text-lg text-white/90 font-light leading-relaxed max-w-3xl transition-delay-300 drop-shadow-md">
             Senior strategy advisory engineered for execution. Engineering sustainable growth, operating models, and market expansion across global jurisdictions.
@@ -260,3 +260,4 @@ export default function ConsultingPage() {
     </div>
   );
 }
+

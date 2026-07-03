@@ -69,7 +69,7 @@ export default function DisclaimerPage() {
             <RevealHeading>LEGAL DISCLAIMER</RevealHeading>
           </h1>
           <p className="scroll-fade-up font-sans text-sm sm:text-base text-black/70 font-light leading-relaxed max-w-2xl pt-2">
-            Important regulatory disclosures, Bar Council compliance notices, and informational terms governing the use of the Arventis Partners web platform.
+            Important regulatory disclosures, Bar Council compliance notices, and informational terms governing the use of the Accleon Partners web platform.
           </p>
         </div>
       </section>
@@ -97,7 +97,7 @@ export default function DisclaimerPage() {
             </h3>
             <div className="space-y-3 font-sans text-xs sm:text-sm text-black/75 leading-relaxed font-light">
               <p>
-                The contents of this website are intended solely to provide general information about Arventis Partners, its founding partners, practice areas, and professional credentials. 
+                The contents of this website are intended solely to provide general information about Accleon Partners, its founding partners, practice areas, and professional credentials. 
               </p>
               <p>
                 Any transmission, receipt, or use of this site or any information contained herein does not create an advocate-client or consultant-client relationship. Users seeking specific legal or strategic advice should consult directly with a qualified partner through formal mandate agreement protocols.
@@ -113,10 +113,10 @@ export default function DisclaimerPage() {
             </h3>
             <div className="space-y-3 font-sans text-xs sm:text-sm text-black/75 leading-relaxed font-light">
               <p>
-                While Arventis Partners endeavours to maintain up-to-date and accurate publications, articles, and sector overviews, the law and commercial landscapes evolve continuously. 
+                While Accleon Partners endeavours to maintain up-to-date and accurate publications, articles, and sector overviews, the law and commercial landscapes evolve continuously. 
               </p>
               <p>
-                Arventis Partners expressly disclaims all liability for actions taken or not taken based on any or all contents of this website. Materials published on this site should not be relied upon as substitute for tailored legal advocacy or commercial consultation.
+                Accleon Partners expressly disclaims all liability for actions taken or not taken based on any or all contents of this website. Materials published on this site should not be relied upon as substitute for tailored legal advocacy or commercial consultation.
               </p>
             </div>
           </div>
@@ -129,7 +129,7 @@ export default function DisclaimerPage() {
             </h3>
             <div className="space-y-3 font-sans text-xs sm:text-sm text-black/75 leading-relaxed font-light">
               <p>
-                All brand trade names, logos, original editorial publications, and strategic frameworks displayed on this platform are the exclusive intellectual property of Arventis Partners. Reproduction without prior written consent is strictly prohibited.
+                All brand trade names, logos, original editorial publications, and strategic frameworks displayed on this platform are the exclusive intellectual property of Accleon Partners. Reproduction without prior written consent is strictly prohibited.
               </p>
               <div className="pt-4 flex justify-center">
                 <Link
@@ -151,3 +151,4 @@ export default function DisclaimerPage() {
     </div>
   );
 }
+

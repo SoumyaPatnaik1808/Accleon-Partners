@@ -2,7 +2,7 @@ import { MetadataRoute } from 'next'
 import { peopleData } from './our-people/peopleData'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.arventispartners.com'
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.accleonpartners.com'
 
   // Generate people routes dynamically
   const peopleRoutes = peopleData.map((person) => ({
@@ -58,3 +58,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...peopleRoutes,
   ]
 }
+

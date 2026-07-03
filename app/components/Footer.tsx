@@ -15,8 +15,8 @@ const Footer = () => {
           {/* Left: Brand Header */}
           <div className="flex items-center justify-start py-2">
             <Image
-              src="/logo.png"
-              alt="Arventis footer logo"
+              src="/logo-whitebg.png"
+              alt="Accleon Partners footer logo"
               width={450}
               height={120}
               unoptimized
@@ -24,7 +24,7 @@ const Footer = () => {
             />
           </div>
 
-          {/* Right: Disclaimer, FAQ & Legal Links (Parallel with ARVENTIS PARTNERS) */}
+          {/* Right: Disclaimer, FAQ & Legal Links (Parallel with Accleon Partners) */}
           <div className="space-y-2.5 md:text-right font-sans text-xs text-black/80">
             <div className="flex flex-wrap items-center gap-x-6 gap-y-2 md:justify-end font-medium">
               <Link href="/disclaimer" className="hover:underline hover:text-black">
@@ -42,7 +42,7 @@ const Footer = () => {
             </div>
 
             <p className="text-[11px] text-black/50 pt-1">
-              © 2026 Arventis Partners. All rights reserved. SEC1 & Statutory Compliance.
+              © 2026 Accleon Partners. All rights reserved. SEC1 & Statutory Compliance.
             </p>
           </div>
         </div>

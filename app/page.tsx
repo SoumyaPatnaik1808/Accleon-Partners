@@ -303,7 +303,7 @@ export default function Home() {
                   then deal with the two not lining up and face consequences.
                 </p>
                 <p>
-                  At Arventis, the same leadership handles both of the domains from the start. Thus, saving you from the hastle of jumping between two diffrent practices.
+                  At Accleon, the same leadership handles both of the domains from the start. Thus, saving you from the hastle of jumping between two diffrent practices.
                 </p>
                 <p>
                  Every step is taken with both business goals and legal implications in mind.
@@ -468,3 +468,4 @@ export default function Home() {
     </div>
   );
 }
+

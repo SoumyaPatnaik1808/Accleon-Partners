@@ -152,7 +152,7 @@ export default function AboutPage() {
                 </h2>
                 <div className="space-y-3 mt-6 mb-4 font-sans text-sm sm:text-base text-black/75 leading-relaxed font-light scroll-fade-up transition-delay-200">
                   <p>
-                    Founded by Suman Thakur, an advocate with a decade in litigation, and Anshuman Mohanty, a strategy leader with 11 years across global markets.
+                    Founded by Suman Thakur, an advocate with a decade in litigation.
                   </p>
                   <p>
                     Most businesses run two advisors: one for strategy, one for law. Then spend weeks reconciling what the two don't agree on.

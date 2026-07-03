@@ -133,8 +133,7 @@ export default function RootLayout({
           { "@type": "Person", "name": "Suman Thakur", "jobTitle": "Founding Partner - Legal Practice" },
           { "@type": "Person", "name": "Yash Thakur", "jobTitle": "Founding Partner" },
           { "@type": "Person", "name": "Sweta Verma", "jobTitle": "Founding Partner" },
-          { "@type": "Person", "name": "Adarsh Kashyap", "jobTitle": "Founding Partner" },
-          { "@type": "Person", "name": "Anshuman Mohanty", "jobTitle": "Strategy Consulting Practice Lead" }
+          { "@type": "Person", "name": "Adarsh Kashyap", "jobTitle": "Founding Partner" }
         ],
         "areaServed": ["Delhi", "Mumbai", "Pune", "Shimla", "Chandigarh", "Kolkata", "Hyderabad", "Lucknow", "Cuttack", "GCC", "UK", "US"],
         "sameAs": [
